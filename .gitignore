@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+data/aclImdb/
+data/*.tar.gz
+data/HDFC_Faq.txt
+data/NCERT-Class-12-Physics-Part-1.pdf
+
+*.h5
+*.keras
+*.pt
+*.bin
+*.safetensors
